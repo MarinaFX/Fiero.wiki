@@ -1,4 +1,5 @@
 | **ID** | **Task** | **User Story** | **Task Estimative** | **Assignee** | **Status** | **Start Date** | **Completion Date** |
+|---|---|---|---|---|---|---|---|
 | 1 | Create P.O. presentation |---| 2 | _João Biazus_ | **To do** |---|---|
 | 2 | Sprint Retrospective |---| 13 | _Brenda Linck, João Biazus, Lucas Justo, Marcelo Diefenbach, Marina Moreira, Natália Brocca_ | **To do** |---|---|
 | 3 | Sprint Review |---| 8 | _Brenda Linck, João Biazus, Lucas Justo, Marcelo Diefenbach, Marina Moreira, Natália Brocca_ | **To do** |---|---|
